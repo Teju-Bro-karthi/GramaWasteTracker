@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grama Waste Tracker</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_live_map">Live Map</string>
+    <string name="nav_blackspot">Blackspot</string>
+    <string name="nav_waste_guide">Waste Guide</string>
+    <string name="nav_admin">Admin</string>
+
+    <!-- Live Map Screen -->
+    <string name="tractor_location">Tractor Location</string>
+    <string name="arrival_alert_title">Tractor Arriving!</string>
+    <string name="arrival_alert_message">The tractor will reach your door in %d minutes.</string>
+    <string name="tracking_active">Tracking Active</string>
+
+    <!-- Blackspot Screen -->
+    <string name="report_blackspot">Report Blackspot</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="photo_taken">Photo Taken</string>
+    <string name="add_description">Add description of the garbage location…</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="report_submitted">Report submitted successfully!</string>
+    <string name="report_failed">Failed to submit report. Please try again.</string>
+    <string name="gps_captured">GPS location captured</string>
+    <string name="no_photo">No photo captured yet. Tap the camera button.</string>
+
+    <!-- Waste Guide Screen -->
+    <string name="waste_segregation_guide">Waste Segregation Guide</string>
+    <string name="dry_waste">Dry Waste</string>
+    <string name="wet_waste">Wet Waste</string>
+    <string name="dry_waste_desc">Non-biodegradable items that can be recycled</string>
+    <string name="wet_waste_desc">Biodegradable kitchen and garden waste</string>
+    <string name="dry_examples">Plastic bottles, glass, paper, metal, cardboard</string>
+    <string name="wet_examples">Food scraps, vegetable peels, leaves, eggshells</string>
+
+    <!-- Admin Screen -->
+    <string name="admin_panel">Admin Panel — Blackspot Reports</string>
+    <string name="pending">Pending</string>
+    <string name="resolved">Resolved</string>
+    <string name="mark_resolved">Mark as Resolved</string>
+    <string name="no_reports">No blackspot reports yet</string>
+
+    <!-- Permissions -->
+    <string name="location_permission_title">Location Permission Required</string>
+    <string name="location_permission_message">This app needs location access to show the tractor on the map and alert you when it is nearby.</string>
+    <string name="grant_access">Grant Access</string>
+    <string name="camera_permission_title">Camera Permission Required</string>
+    <string name="camera_permission_message">Camera access is needed to take photos of garbage blackspots.</string>
+
+    <!-- Tracking -->
+    <string name="start_tracking">Start Tracking</string>
+    <string name="stop_tracking">Stop Tracking</string>
+    <string name="waiting_tractor">Waiting for tractor data…</string>
+    <string name="next_street">Next street: %s</string>
+
+    <!-- General -->
+    <string name="loading">Loading…</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+</resources>

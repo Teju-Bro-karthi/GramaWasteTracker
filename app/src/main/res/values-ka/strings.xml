@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಗ್ರಾಮ ತ್ಯಾಜ್ಯ ಟ್ರ್ಯಾಕರ್</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_live_map">ನಕ್ಷೆ</string>
+    <string name="nav_blackspot">ಕಪ್ಪುಚುಕ್ಕೆ</string>
+    <string name="nav_waste_guide">ತ್ಯಾಜ್ಯ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="nav_admin">ನಿರ್ವಾಹಕ</string>
+
+    <!-- Live Map Screen -->
+    <string name="tractor_location">ಟ್ರ್ಯಾಕ್ಟರ್ ಸ್ಥಳ</string>
+    <string name="arrival_alert_title">ಟ್ರ್ಯಾಕ್ಟರ್ ಆಗಮನ!</string>
+    <string name="arrival_alert_message">ಟ್ರ್ಯಾಕ್ಟರ್ ನಿಮ್ಮ ಬಾಗಿಲಿಗೆ %d ನಿಮಿಷಗಳಲ್ಲಿ ತಲುಪುತ್ತದೆ.</string>
+    <string name="tracking_active">ಟ್ರ್ಯಾಕಿಂಗ್ ಸಕ್ರಿಯವಾಗಿದೆ</string>
+
+    <!-- Blackspot Screen -->
+    <string name="report_blackspot">ಕಪ್ಪುಚುಕ್ಕೆ ವರದಿ ಮಾಡಿ</string>
+    <string name="take_photo">ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <string name="photo_taken">ಫೋಟೋ ತೆಗೆಯಲಾಗಿದೆ</string>
+    <string name="add_description">ಕಸದ ಸ್ಥಳದ ವಿವರಣೆಯನ್ನು ಸೇರಿಸಿ…</string>
+    <string name="submit_report">ವರದಿ ಸಲ್ಲಿಸಿ</string>
+    <string name="report_submitted">ವರದಿ ಯಶಸ್ವಿಯಾಗಿ ಸಲ್ಲಿಸಲಾಗಿದೆ!</string>
+    <string name="report_failed">ವರದಿ ಸಲ್ಲಿಸಲು ವಿಫಲವಾಗಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="gps_captured">GPS ಸ್ಥಳ ಸೆರೆಹಿಡಿಯಲಾಗಿದೆ</string>
+    <string name="no_photo">ಇನ್ನೂ ಫೋಟೋ ತೆಗೆಯಲಾಗಿಲ್ಲ. ಕ್ಯಾಮೆರಾ ಬಟನ್ ಒತ್ತಿರಿ.</string>
+
+    <!-- Waste Guide Screen -->
+    <string name="waste_segregation_guide">ತ್ಯಾಜ್ಯ ವಿಂಗಡಣೆ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="dry_waste">ಒಣ ತ್ಯಾಜ್ಯ</string>
+    <string name="wet_waste">ಹಸಿ ತ್ಯಾಜ್ಯ</string>
+    <string name="dry_waste_desc">ಮರುಬಳಕೆ ಮಾಡಬಹುದಾದ ಜೈವಿಕ ವಿಘಟನೀಯವಲ್ಲದ ವಸ್ತುಗಳು</string>
+    <string name="wet_waste_desc">ಜೈವಿಕ ವಿಘಟನೀಯ ಅಡುಗೆ ಮನೆ ಮತ್ತು ತೋಟದ ತ್ಯಾಜ್ಯ</string>
+    <string name="dry_examples">ಪ್ಲಾಸ್ಟಿಕ್ ಬಾಟಲಿಗಳು, ಗಾಜು, ಕಾಗದ, ಲೋಹ, ಕಾರ್ಡ್‌ಬೋರ್ಡ್</string>
+    <string name="wet_examples">ಆಹಾರ ತುಣುಕುಗಳು, ತರಕಾರಿ ಸಿಪ್ಪೆಗಳು, ಎಲೆಗಳು, ಮೊಟ್ಟೆಯ ಚಿಪ್ಪುಗಳು</string>
+
+    <!-- Admin Screen -->
+    <string name="admin_panel">ನಿರ್ವಾಹಕ ಫಲಕ — ಕಪ್ಪುಚುಕ್ಕೆ ವರದಿಗಳು</string>
+    <string name="pending">ಬಾಕಿ ಇದೆ</string>
+    <string name="resolved">ಪರಿಹರಿಸಲಾಗಿದೆ</string>
+    <string name="mark_resolved">ಪರಿಹರಿಸಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ</string>
+    <string name="no_reports">ಇನ್ನೂ ಯಾವುದೇ ಕಪ್ಪುಚುಕ್ಕೆ ವರದಿಗಳಿಲ್ಲ</string>
+
+    <!-- Permissions -->
+    <string name="location_permission_title">ಸ್ಥಳ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ</string>
+    <string name="location_permission_message">ನಕ್ಷೆಯಲ್ಲಿ ಟ್ರ್ಯಾಕ್ಟರ್ ತೋರಿಸಲು ಮತ್ತು ಅದು ಹತ್ತಿರದಲ್ಲಿದ್ದಾಗ ಎಚ್ಚರಿಸಲು ಈ ಅಪ್ಲಿಕೇಶನ್‌ಗೆ ಸ್ಥಳ ಪ್ರವೇಶದ ಅಗತ್ಯವಿದೆ.</string>
+    <string name="grant_access">ಪ್ರವೇಶ ನೀಡಿ</string>
+    <string name="camera_permission_title">ಕ್ಯಾಮೆರಾ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ</string>
+    <string name="camera_permission_message">ಕಸದ ಕಪ್ಪುಚುಕ್ಕೆಗಳ ಫೋಟೋಗಳನ್ನು ತೆಗೆಯಲು ಕ್ಯಾಮೆರಾ ಪ್ರವೇಶದ ಅಗತ್ಯವಿದೆ.</string>
+
+    <!-- Tracking -->
+    <string name="start_tracking">ಟ್ರ್ಯಾಕಿಂಗ್ ಆರಂಭಿಸಿ</string>
+    <string name="stop_tracking">ಟ್ರ್ಯಾಕಿಂಗ್ ನಿಲ್ಲಿಸಿ</string>
+    <string name="waiting_tractor">ಟ್ರ್ಯಾಕ್ಟರ್ ಡೇಟಾಗಾಗಿ ಕಾಯುತ್ತಿದೆ…</string>
+    <string name="next_street">ಮುಂದಿನ ರಸ್ತೆ: %s</string>
+
+    <!-- General -->
+    <string name="loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="error_occurred">ದೋಷ ಸಂಭವಿಸಿದೆ</string>
+    <string name="ok">ಸರಿ</string>
+    <string name="cancel">ರದ್ದುಮಾಡಿ</string>
+</resources>
